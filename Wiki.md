@@ -1,0 +1,21 @@
+Documento em elaboração - finalizar no final do projeto com o aval da dupla.
+***
+
+
+# 📚 Bem vindo à Wiki do Projeto Ponte de Gerações!
+
+### Frontend
+- **Flaticon**  
+  - [Site oficial](https://www.flaticon.com/)  
+  - Site de disponibilização gratuita de ícones/vetores, utilizado para escolher o favicon do projeto.
+
+- **ManageEngine Site 24x7**  
+  - [Site oficial](https://www.site24x7.com/)  
+  - Site com diversas soluções, utilizado para extrair a cor hexadecimal do favicon.ico escolhido a fim de utilizá-la no design.
+
+- **Pexels**  
+  - [Site oficial](https://www.pexels.com/pt-br/)  
+  - Site que oferece fotos profissionais de alta qualidade e inteiramente grátis licenciadas sob a licença do Pexels, utilizado para inserir no projeto de forma estática.
+
+### Backend
+
