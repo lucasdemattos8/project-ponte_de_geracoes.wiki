@@ -1,0 +1,1 @@
+Registro de Dailys realizadas durante o projeto.
