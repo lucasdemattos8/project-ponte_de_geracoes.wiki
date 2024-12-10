@@ -11,3 +11,10 @@ _Ajustes:_
 _Plus (dependendo do tempo utilizado durante as primeiras Sprints):_
 * Campo de filtragem por bairro;
 * Página específica para cada ajudante (Contendo foto, descrição, região, vezes que ajudou, etc.).
+
+## Daily 10/12/2024 - 10h30
+* Comunicadas as dificuldades do Front e do Back (relacionadas ao CSS e ao banco de dados, respectivamente)
+
+* Combinado que Vitória (responsável pelo Front) fará a classe e repositor dos Ajudados, da issue #13 (Back).
+
+No mais, segue-se o planejado.
