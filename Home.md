@@ -15,4 +15,13 @@ Documento em elaboração - finalizar no final do projeto com o aval da dupla.
   - [Site oficial](https://www.pexels.com/pt-br/)  
   - Site que oferece fotos profissionais de alta qualidade e inteiramente grátis licenciadas sob a licença do Pexels, utilizado para inserir no projeto de forma estática.
 
+- **W3Schools**
+  - [Site oficial](https://www.w3schools.com/)  
+  - Site que oferece tutoriais e documentações de HTML, CSS e linguagens de programação, utilizado para inserir os botões do carrossel da Home Page, através do UTF-8 Arrows (Misc Symbols and Arrows).
+
+- **iconsDB**
+  - [Site oficial](https://www.iconsdb.com/)  
+  - Site que oferece ícones/vetores com a possibilidade de definir a cor hexadecimal, utilizado para inserir os ícones das sessões de benefícios na cor de destaque do site.
+
+
 ### Backend
