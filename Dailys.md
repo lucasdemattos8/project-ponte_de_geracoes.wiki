@@ -54,3 +54,7 @@ Alinhado que o...
 Front verificará a possibilidade de:
 * Inserir um botão para o ajudado entrar em contato com o ajudante, na página de cadastrados (/registered).
 * Criar uma página de perfil para os usuários e que seja relacionada no botão de entrear em contado da página de cadastrados.
+
+## Daily 17/12/2024 - 10h30
+
+## Daily 18/12/2024 - 10h30
