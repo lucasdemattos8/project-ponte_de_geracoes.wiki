@@ -23,5 +23,13 @@ Documento em elaboração - finalizar no final do projeto com o aval da dupla.
   - [Site oficial](https://www.iconsdb.com/)  
   - Site que oferece ícones/vetores com a possibilidade de definir a cor hexadecimal, utilizado para inserir os ícones das sessões de benefícios na cor de destaque do site.
 
+- **Bootstrap**
+  - [Site oficial](https://getbootstrap.com/)
+  - Cogitada a utilização do bootstrap mas após verificado que o CSS de todo o projeto desconfigura devido ao CSS setado pelo bootstrap, foi descartada a possibilidade.
+
+- **Banco de dados: H2**
+  - [Site oficial](https://www.h2database.com/html/main.html)
+  - Realizado o download do H2 para rodar o banco de dados como dev.
+
 
 ### Backend
