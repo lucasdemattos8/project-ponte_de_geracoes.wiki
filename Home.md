@@ -27,4 +27,46 @@ Documento em elaboração - finalizar no final do projeto com o aval da dupla.
   - Realizado o download do H2 para rodar o banco de dados como dev.
 
 
-### Backend
+### Back-end
+
+#### Arquitetura de pacotes
+- [Arquitetura Back-end Java - Coordenação de Arquitetura de Soluções de TIC](https://wiki-coatic.saude.gov.br/backend-java)
+  - Descrição e recomendações sobre como organizar a arquitetura de pacotes em projetos back-end Java.
+  
+- [Estrutura Típica de um Projeto Spring Boot, Pacotes e Boas Práticas - LinkedIn](https://www.linkedin.com/pulse/estrutura-t%C3%ADpica-de-um-projeto-spring-boot-pacotes-e-boas-paulino-mflqf/)
+  - Guia sobre a estrutura ideal para projetos Spring Boot, abordando pacotes e boas práticas.
+
+#### Referência de projeto back-end
+
+- [Petclinic Rest - Github](https://github.com/spring-petclinic/spring-petclinic-rest/tree/master/src/main/java/org/springframework/samples/petclinic)
+  - Exemplo de repositório utilizado de referência por sua implementação de um projeto Spring Boot REST.
+
+#### Referência de implementação de funcionalidades
+
+- [Uploading Images in a Spring Boot Project - Medium](https://medium.com/@dulanjayasandaruwan1998/uploading-images-in-a-spring-boot-project-a-step-by-step-guide-8a55248ea520)
+  - Tutorial sobre como implementar o upload de imagens em um projeto Spring Boot.
+
+- [API Rest com paginação usando Spring Data - Medium](https://fabiano-eprogramar.medium.com/api-rest-com-pagina%C3%A7%C3%A3o-usando-spring-data-e-query-9eddb29c9223)
+  - Como implementar paginação em APIs REST usando Spring Data.
+
+#### Tratamento de exceções
+- [Global Exception Handler - Baeldung](https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc)
+  - Guia sobre como implementar um manipulador global de exceções em Java.
+
+- [Boas práticas com Exceptions - DeveloperInitiative](https://deviniciative.wordpress.com/2020/07/13/melhores-praticas-para-lidar-com-exceptions-em-java/)
+  - Artigo sobre as melhores práticas para tratar exceções em projetos Java.
+
+#### Boas práticas back-end
+- [Documentação SpringDoc - Swagger](https://springdoc.org/)
+  - Documentação para utilizar o SpringDoc e integrar o Swagger com projetos Spring Boot.
+
+#### Testes - JUnit 5
+- [JUnit 5 - GeeksforGeeks](https://www.baeldung.com/junit-5/)
+  - Introdução ao JUnit 5, com exemplos de como escrever e executar testes.
+
+- [JUnit 5 - Baeldung](https://www.geeksforgeeks.org/introduction-to-junit-5/)
+  - Guia sobre como utilizar JUnit 5 para testes unitários em Java.
+
+#### Banco de dados - H2
+- [H2 Database Engine](https://www.h2database.com)
+  - Site oficial do banco de dados H2, utilizado para perfil de desenvolvimento back-end.
