@@ -43,3 +43,14 @@ Alinhado que o...
 * Front fará o merge com o mpv pronto e fará "ajustes finos" se possível (considerando que a entrega do projeto está prevista para o próximo dia útil.
 
 _PS: Na aula de hoje (13/12) o prazo para entrega foi prorrogado, passando da tarde do dia 16/12 para as 12h do dia 19/12. Dessa forma, foi alinhado que na segunda (16/12) será realizada a apresentação do projeto e nos dois dias posteriores serão estudadas as possibilidades de implementação dos ajustes finos do Front._
+
+## Daily 16/12/2024 - 10h30
+* Definido que os próximos dias "extras" serão utilizados para testes e possíveis implementações "plus".
+Alinhado que o...
+* Back informará na wiki entre hoje e amanhã as referências utilizadas para implementações.
+* Back informará o Front se houver algo que queira acrescentar na apresentação além do que já foi definido na issue #11.
+* Back verificará a possibilidade de criar relacionamentos/funções para criar um perfil de usuário.
+
+Front verificará a possibilidade de:
+* Inserir um botão para o ajudado entrar em contato com o ajudante, na página de cadastrados (/registered).
+* Criar uma página de perfil para os usuários e que seja relacionada no botão de entrear em contado da página de cadastrados.
