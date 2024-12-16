@@ -20,7 +20,26 @@ _Plus (dependendo do tempo utilizado durante as primeiras Sprints):_
 No mais, segue-se o planejado.
 
 ## Daily 11/12/2024 - 10h30
-* Alinhado que frontend vai focar na implementação das páginas, impossibilitando implementação do backend.
+Alinhado que o...
+* Frontend vai focar na implementação das páginas, impossibilitando implementação do backend.
 
-* Alinhado que backend vai finalizar as atividades previstas, verificar sobre API de imagens e ajudar na integração quando for o momento.
+* Backend vai finalizar as atividades previstas, verificar sobre API de imagens e ajudar na integração quando for o momento.
 No mais, segue-se o planejado.
+
+## Daily 12/12/2024 - 10h30
+Alinhado...
+* Que as funções que o back implementar não precisam necessáriamente serem puxadas no front, única e exclusivamente por causa do prazo de entrega.
+
+* Modo e comportamente esperado da função de importar imagem dos cadastrados para o back.
+
+* Que o Front vai alimentar o banco de dados próprio para implementar a página de Cadastrados por completo e também realizar possíveis ajustes na Home Page.
+
+## Daily 13/12/2024 - 10h30
+Alinhado que o...
+* Back e o front serão apresentadas de forma "individual" onde cada responsável apresentará a parte no qual ficou responsável.
+
+* Backend vai fazer o merge da sua branch para facilitar as atividades do front.
+
+* Front fará o merge com o mpv pronto e fará "ajustes finos" se possível (considerando que a entrega do projeto está prevista para o próximo dia útil.
+
+_PS: Na aula de hoje (13/12) o prazo para entrega foi prorrogado, passando da tarde do dia 16/12 para as 12h do dia 19/12. Dessa forma, foi alinhado que na segunda (16/12) será realizada a apresentação do projeto e nos dois dias posteriores serão estudadas as possibilidades de implementação dos ajustes finos do Front._
