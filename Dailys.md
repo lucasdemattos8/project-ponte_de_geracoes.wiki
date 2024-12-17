@@ -56,5 +56,9 @@ Front verificará a possibilidade de:
 * Criar uma página de perfil para os usuários e que seja relacionada no botão de entrear em contado da página de cadastrados.
 
 ## Daily 17/12/2024 - 10h30
+* Alinhados procedimentos para apresentação do projeto.
+* Alinhado que o back vai mexer no front para implementar POST e PUT, conforme issue #10.
+* Solicitada a alteração do parâmetro de data de nascimento de dob para birthDate, para alinhar com o back.
+* Front criará novos campos na página de Register e EditRegistration para conter os campos do banco de dados.
 
 ## Daily 18/12/2024 - 10h30
