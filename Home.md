@@ -1,4 +1,3 @@
-Documento em elaboração - finalizar no final do projeto com o aval da dupla.
 ***
 # 📚 Bem vindo à Wiki do Projeto Ponte de Gerações!
 
